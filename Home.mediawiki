@@ -8,7 +8,7 @@
 
 *'''Project Code: ''' [https://github.com/ujdcodr/dhcprelay DHCP Relay Implementation in ns-3].
 
-== Work Schedule ==
+== Weekly Plan ==
 
 <h3> Week 1</h3>
  * Installation of ns-3.26 

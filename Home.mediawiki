@@ -17,6 +17,6 @@
 
 == Work Progress ==
 
-Week 1: Installation of ns-3.26 and Reading about RFC 2131.
+#Week 1: Installation of ns-3.26 and Reading about RFC 2131.
 *Installation of ns-3.26 is successfully completed and this [https://codereview.appspot.com/download/issue279540043_140001.diff Patch] has been successfully applied and tested.
 *Reading about RFC 2131, is to be started.

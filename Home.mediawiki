@@ -10,13 +10,13 @@
 
 == Work Schedule ==
 
-*Week 1: Installation of ns-3.26 and Reading about RFC 2131.
-*Week 2:
-*Week 3:
-*Week 4: 
 
-== Work Progress ==
+<h3> Week 1</h3>
+ * Installation of ns-3.26 
+ * Running the DHCP Implementation in ns-3
+ * Walk through of RFC 2131
+ * Relating DHCP Implementation with the norms presented in the RFC
 
-Week 1: Installation of ns-3.26 and Reading about RFC 2131.
-*Installation of ns-3.26 is successfully completed and this [https://codereview.appspot.com/download/issue279540043_140001.diff Patch] has been successfully applied and tested.
-*Reading about RFC 2131, is to be started.
+# Week 2:
+# Week 3:
+# Week 4:  

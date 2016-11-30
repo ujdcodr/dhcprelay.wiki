@@ -10,10 +10,10 @@
 
 == Work Schedule ==
 
-# Week 1: Installation of ns-3.26 and Reading about RFC 2131.
-# Week 2:
-# Week 3:
-# Week 4: 
+*Week 1: Installation of ns-3.26 and Reading about RFC 2131.
+*Week 2:
+*Week 3:
+*Week 4: 
 
 == Work Progress ==
 
